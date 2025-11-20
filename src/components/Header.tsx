@@ -1,4 +1,5 @@
 import React from 'react';
+import { FaTasks } from "react-icons/fa";
 
 // Interfaz para las props del componente
 interface HeaderProps {
@@ -14,7 +15,7 @@ const Header: React.FC<HeaderProps> = ({title = "Registro de Tareas"}) => {
             <div className="dashBottom"></div>
             <div className="circle"></div>
         </div>
-        <h1>{title}</h1>
+        <h1>{title} <FaTasks/></h1>
         <input
             type="text"
             className="searchInput"
