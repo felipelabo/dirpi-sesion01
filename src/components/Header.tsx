@@ -15,7 +15,7 @@ const Header: React.FC<HeaderProps> = ({title = "Registro de Tareas"}) => {
             <div className="dashBottom"></div>
             <div className="circle"></div>
         </div>
-        <h1>{title} <FaTasks/></h1>
+        <h2>{title} <FaTasks/></h2>
         <input
             type="text"
             className="searchInput"
