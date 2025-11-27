@@ -1,9 +1,4 @@
 #root {
-  width: 100svw;
-  height: 100svh;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
   background-color: #dedede;
 }
 
@@ -91,4 +86,94 @@
   border: 1px solid #ccc;
   width: 200px;
   background-color: #ffffff;
+}
+
+/*Css reloj digital*/
+
+.content-app{
+  display: flex;
+  height: 100svh;
+  width: 100svw;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.content-clock{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-clock h1, .content-register h1{
+  color:#333; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  font-size: 2rem;
+}
+
+.content-app-item{
+  flex:1 1 0;
+}
+
+.clock-number p{
+  color:#333;
+}
+
+.clock{
+  color:#333;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  font-size: 5rem;
+}
+
+.btn-register{
+  margin-top: 2rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: #333;
+  color: #fff;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.content-register{
+  color:#333;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: start;
+  gap: 1rem;
+  height: 100%;
+}
+
+.content-register ul{
+  list-style: none;
+  flex: 1;
+  overflow-y: auto;
+  width: 100%;
+}
+
+.content-register ul li{
+  background-color: #333;
+  color:#dedede;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.content-register ul li span{
+  font-weight: bold;
+  margin-left: 1rem;
 }

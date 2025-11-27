@@ -1,16 +1,10 @@
 import './App.css'
-import Header from './components/Header';
-import Content from './components/Content';
+import Home from './pages/Home';
 
 function App() {
 
   return (
-    <div className="notificationsFrame">
-        <div className="panel">
-          <Header />
-          <Content />
-        </div>
-    </div>
+    <Home />
   )
 }
 
